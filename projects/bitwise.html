@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Bitwise - Track. Eat. Thrive</title>
+  <meta content="Bitwise is an AI-powered calorie tracker that reads your meal from a photo using Gemini Vision and turns your eating habits into scores, streaks, and coaching." name="description">
+  <meta content="calorie tracker, nutrition app, gemini vision, ai food scanner, macro tracker, flutter app" name="keywords">
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="../assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="../assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="../assets/vendor/venobox/venobox.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="../assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Personal - v2.2.0
+  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body data-gr-c-s-loaded="true">
+
+  <!-- ======= Portfolio Details ======= -->
+  <main id="main">
+    <div id="portfolio-details" class="portfolio-details">
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-12 portfolio-info">
+            <br>
+            <h2 style="color:#2E4A34">🍽️ Bitwise - Track. Eat. Thrive</h2>
+
+            <ul>
+              <li><strong>Tech Stack</strong>: Flutter, Dart, Firebase (Authentication & Firestore), Gemini API, Provider (State Management), go_router, fl_chart</li>
+              <li><strong>Project Type</strong>: Mobile Application — AI App Series (Build 1 of 10)</li>
+              <li><strong>Status</strong>: In Development 🚧</li>
+              <li><strong>GitHub</strong>: <a href="#" target="_blank">View Project</a></li>
+            </ul>
+
+            <p>
+              <strong>Bitwise</strong> is an AI-powered calorie and nutrition tracker. Point the camera at a plate and Gemini Vision identifies every item, estimates portions, and returns a full macro breakdown — no manual food search, no barcode scanning. Logged meals feed a statistics engine that turns a month of eating into a nutrition score, streaks, weekday patterns, and personalized coaching from an AI chat assistant.
+            </p>
+
+            <h4 style="color:#2E4A34; margin-top: 20px;">🚀 Key Features</h4>
+            <ul>
+              <li><strong>📸 AI Food Scanner</strong> - Snap a photo and Gemini Vision returns detected items, portion sizes, calories, protein, carbs, fat, fiber, sugar, and a per-item confidence score</li>
+              <li><strong>📊 Nutrition Statistics</strong> - Composite 0–100 nutrition score with an A–E grade, current & longest streaks, best/worst days, weekday calorie patterns, and calorie volatility</li>
+              <li><strong>🤖 AI Coach Chat</strong> - A conversational assistant that opens every chat already aware of today's logged totals and answers macro/meal questions in context</li>
+              <li><strong>🔥 Personalized Suggestions</strong> - Gemini analyzes the last 7/30/90 days and returns exactly 3 tailored, tone-coded tips (with a local rule-based fallback if the AI call fails)</li>
+              <li><strong>💧 Water & Daily Targets</strong> - Glass-based water tracking plus BMI/BMR-driven daily calorie, protein, and water goals (Mifflin-St Jeor formula)</li>
+              <li><strong>📈 Trends & Charts</strong> - Calorie trend line with goal overlay, macro-split donut, weekly bar chart, and a logging-activity heatmap</li>
+            </ul>
+
+            <h4 style="color:#2E4A34; margin-top: 20px;">📱 Screens</h4>
+            <div class="row">
+              <div class="col-md-4">
+                <ul>
+                  <li>🏠 Home Dashboard</li>
+                  <li>📷 Camera Scanner</li>
+                  <li>🍲 Food Details</li>
+                </ul>
+              </div>
+              <div class="col-md-4">
+                <ul>
+                  <li>📊 Statistics</li>
+                  <li>💬 AI Chatbot</li>
+                  <li>👤 Profile</li>
+                </ul>
+              </div>
+              <div class="col-md-4">
+                <ul>
+                  <li>🔐 Sign In / Sign Up</li>
+                  <li>🔑 Forgot Password</li>
+                  <li>⚙️ Settings</li>
+                </ul>
+              </div>
+            </div>
+
+            <h4 style="color:#2E4A34; margin-top: 20px;">🛠️ Technical Architecture</h4>
+            <ul>
+              <li><strong>Frontend</strong>: Flutter with Provider for state management, go_router for navigation & auth-gated redirects</li>
+              <li><strong>Backend</strong>: Firebase Firestore for meals, day-summaries, and water logs (batched writes keep daily aggregates in sync)</li>
+              <li><strong>Authentication</strong>: Firebase Auth with email/password, live auth-state stream for route protection</li>
+              <li><strong>AI Layer</strong>: Google Gemini generateContent API with structured JSON response schemas for image analysis, chat, and suggestions</li>
+              <li><strong>Charts</strong>: fl_chart for line, bar, and pie/donut visualizations</li>
+              <li><strong>Camera</strong>: Native camera package with flash, front/back flip, and live preview cover-fit</li>
+            </ul>
+
+            <h4 style="color:#2E4A34; margin-top: 20px;">💡 Key Implementations</h4>
+            <ul>
+              <li>Model-rotation queue that auto-retires deprecated/404 Gemini models mid-session and inserts Google's recommended replacement</li>
+              <li>Dual auth transport (API-key header + Bearer token) with automatic fallback on 401/403</li>
+              <li>Truncated-JSON salvage parser that reconstructs valid suggestion data when a response hits MAX_TOKENS</li>
+              <li>Batched Firestore writes so per-meal entries and daily aggregate totals never drift out of sync, even on delete</li>
+              <li>Composite nutrition scoring: consistency + calorie adherence + protein + over-goal ratio, weighted into a single 0–100 score</li>
+              <li>Range-based statistics (7/30/90 day) with derived metrics — volatility, half-vs-half trend, weekday averages — computed client-side via extensions</li>
+            </ul>
+
+            <h4 style="color:#2E4A34; margin-top: 20px;">📈 Stats & Insights</h4>
+            <ul>
+              <li>Nutrition Score: 0–100 composite with A–E letter grade</li>
+              <li>Current & Longest Streak: consecutive logged days</li>
+              <li>Consistency: % of days logged within the selected range</li>
+              <li>Goal Hits: days meeting protein / fiber / sugar targets</li>
+              <li>AI Suggestions: 3 personalized tips per range, refreshed on demand</li>
+            </ul>
+
+            <h4 style="color:#2E4A34; margin-top: 20px;">🔒 Security Features</h4>
+            <ul>
+              <li>Secure Firebase Authentication with friendly, mapped error messages</li>
+              <li>Per-user Firestore document scoping (users/{uid}/meals, /water)</li>
+              <li>Auth-state gated routing — protected screens redirect unauthenticated users to sign-in</li>
+              <li>API key loaded from .env, never hardcoded in source</li>
+            </ul>
+
+            <p style="margin-top: 20px;">
+              <strong>Built with ❤️ using Flutter</strong> — App 1 of a 10-app AI series. Available on Android and iOS platforms.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </div><!-- End Portfolio Details -->
+  </main><!-- End #main -->
+
+  <!-- Vendor JS Files -->
+  <script async="" src="//www.google-analytics.com/analytics.js"></script>
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="../assets/vendor/php-email-form/validate.js"></script>
+  <script src="../assets/vendor/waypoints/jquery.waypoints.min.js"></script>
+  <script src="../assets/vendor/counterup/counterup.min.js"></script>
+  <script src="../assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="../assets/vendor/venobox/venobox.min.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="../assets/js/main.js"></script>
+
+  <script>
+    if (window.self == window.top) {
+      (function(i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r;
+        i[r] = i[r] || function() {
+          (i[r].q = i[r].q || []).push(arguments)
+        }, i[r].l = 1 * new Date();
+        a = s.createElement(o),
+          m = s.getElementsByTagName(o)[0];
+        a.async = 1;
+        a.src = g;
+        m.parentNode.insertBefore(a, m)
+      })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+      ga('create', 'UA-55234356-4', 'auto');
+      ga('send', 'pageview');
+    }
+  </script>
+
+</body>
+
+</html>
